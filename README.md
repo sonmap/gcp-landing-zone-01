@@ -1,6 +1,6 @@
 # GCP Landing Zone 01
 
-`gcp-landing-zone-01` is a customized Google Cloud Landing Zone repository based on the PBMM on GCP onboarding pattern and Terraform Example Foundation concepts.
+`gcp-landing-zone-01` is a customized Google Cloud Landing Zone repository based on the SONMAP on GCP onboarding pattern and Terraform Example Foundation concepts.
 
 This repository is used to build and operate the LAND-A Google Cloud foundation with Terraform. It contains bootstrap, organization, environment, network, project, policy, and workload onboarding layers.
 
